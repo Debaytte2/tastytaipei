@@ -1,7 +1,9 @@
 var activeFilters = {};
 
 function hasRealPhoto(r) {
-  return !!(r.image_url && (r.image_url.indexOf('restaurant-photos') !== -1 || r.image_url.indexOf('images.unsplash.com') !== -1));
+  if (!r.image_url || r.photo_is_placeholder) return false;
+  if (/^https?:\/\//i.test(r.image_url)) return false; // remote URLs no longer accepted
+  return r.image_url.indexOf('restaurant-photos') !== -1;
 }
 
 function renderRestaurantGrid(restaurants) {
@@ -18,7 +20,7 @@ function renderRestaurantGrid(restaurants) {
     var name = (lang === 'zh' && r.name_zh) ? r.name_zh : r.name;
     var cuisine = (lang === 'zh' && r.cuisine_zh) ? r.cuisine_zh : r.cuisine;
     var imgHtml = hasRealPhoto(r)
-      ? '<img src="'+escHtml(r.image_url)+'" alt="'+escHtml(name)+'" loading="lazy" referrerpolicy="no-referrer" onload="this.classList.add(\'r-img-loaded\')" onerror="this.classList.add(\'r-img-loaded\')"/>'
+      ? '<img src="'+escHtml(r.image_url)+'" alt="'+escHtml(name)+'" loading="lazy" decoding="async" width="800" height="600" referrerpolicy="no-referrer" onload="this.classList.add(\'r-img-loaded\')" onerror="imgFallback(this)"/>'
       : '<div class="r-card-img-empty">🍽</div>';
     var subline = (lang !== 'zh' && r.name_zh) ? (r.name_zh + ' · ' + r.district) : r.district;
     html += '<a class="r-card" href="/restaurant/'+r.slug+'/" onclick="return handleCardClick(event,\''+r.id+'\')">' +

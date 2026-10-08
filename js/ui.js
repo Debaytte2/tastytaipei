@@ -5,6 +5,16 @@ var _homeUrl = location.pathname + location.search + location.hash;
 
 function escHtml(str){ return String(str).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
 
+// Shared <img> onerror handler: swap to the branded placeholder exactly once.
+// Guarded with a dataset flag so a broken placeholder can't loop forever.
+function imgFallback(el) {
+  if (el.dataset.fallbackApplied) return;
+  el.dataset.fallbackApplied = '1';
+  el.onerror = null;
+  el.src = '/images/placeholder.webp';
+  el.classList.add('r-img-loaded');
+}
+
 function handleCardClick(event, id) {
   if (event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) {
     return true;

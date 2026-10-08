@@ -77,6 +77,47 @@ def write_file(path, content):
         f.write(content)
 
 
+# ── Image validation ─────────────────────────────────────────────────────────
+
+MAX_IMAGE_BYTES = 150 * 1024
+
+
+def validate_images(restaurants):
+    """Every restaurant must reference a real, local, reasonably-sized image.
+
+    Fails the build (non-zero exit, offenders listed) if any entry has an
+    empty image_url, a remote (http) image_url, a path to a missing file, or
+    a file over MAX_IMAGE_BYTES. Run this before generating any pages so a
+    bad image never reaches production.
+    """
+    offenders = []
+    for r in restaurants:
+        slug = r.get("slug", r.get("name", "?"))
+        url = r.get("image_url", "")
+        if not url:
+            offenders.append(f"{slug}: image_url is empty")
+            continue
+        if url.startswith("http"):
+            offenders.append(f"{slug}: image_url is remote ({url})")
+            continue
+        local_path = os.path.join(ROOT, url.lstrip("/"))
+        if not os.path.isfile(local_path):
+            offenders.append(f"{slug}: file not found ({url})")
+            continue
+        size = os.path.getsize(local_path)
+        if size > MAX_IMAGE_BYTES:
+            offenders.append(
+                f"{slug}: file too large ({size // 1024}KB > {MAX_IMAGE_BYTES // 1024}KB, {url})"
+            )
+
+    if offenders:
+        print(f"IMAGE VALIDATION FAILED — {len(offenders)} offender(s):", flush=True)
+        for o in offenders:
+            print(f"  - {o}", flush=True)
+        raise SystemExit(1)
+    print(f"Image validation passed for {len(restaurants)} restaurants.")
+
+
 # ── Shared HTML fragments ─────────────────────────────────────────────────────
 
 FONTS = (
@@ -258,7 +299,9 @@ def restaurant_page(r, lang=DEFAULT_LANG):
     desc_block = f'<p class="sp-desc">{esc(raw_desc)}</p>' if raw_desc else ""
 
     img_tag = (
-        f'<img class="sp-hero" src="{esc(img_url)}" alt="{esc(r["name"])}" referrerpolicy="no-referrer" loading="eager"/>'
+        f'<img class="sp-hero" src="{esc(img_url)}" alt="{esc(r["name"])}" referrerpolicy="no-referrer" '
+        f'loading="lazy" decoding="async" width="900" height="300" '
+        f'onerror="imgFallback(this)"/>'
         if img_url else ""
     )
 
@@ -317,7 +360,9 @@ def cuisine_district_page(cuisine, district, restaurants):
         rslug = slugify(r["name"])
         img = r.get("image_url", "")
         img_tag = (
-            f'<img class="sp-r-img" src="{esc(img)}" alt="{esc(r["name"])}" referrerpolicy="no-referrer" loading="lazy"/>'
+            f'<img class="sp-r-img" src="{esc(img)}" alt="{esc(r["name"])}" referrerpolicy="no-referrer" '
+            f'loading="lazy" decoding="async" width="260" height="170" '
+            f'onerror="imgFallback(this)"/>'
             if img else '<div class="sp-r-img"></div>'
         )
         cards += f"""\
@@ -387,6 +432,8 @@ def main():
     DATA_FILE = os.path.join(ROOT, "restaurants.json")
     with open(DATA_FILE, encoding="utf-8") as f:
         restaurants = json.load(f)
+
+    validate_images(restaurants)
 
     sitemap_pages = [
         (f"{BASE}/", TODAY),

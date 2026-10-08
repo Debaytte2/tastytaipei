@@ -11,7 +11,7 @@
     "price_min": 600,
     "rating": 4.9,
     "review_count": "598 reviews",
-    "image_url": "https://images.unsplash.com/photo-1551024601-bec78aea704b?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/9-birds-bistro.webp",
     "address": "Alley 7, Lane 251, Sec 3, Zhongxiao E Rd, Da'an District",
     "hours": "Tue–Thu & Sun 6pm–12am · Fri–Sat 6pm–2am · Mon closed",
     "phone": "+886 2 2721 5100",
@@ -127,7 +127,7 @@
     "price_min": 600,
     "rating": 4.7,
     "review_count": "876 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 3, Lane 161, Xinyi Rd, Sec 4, Da'an District",
     "hours": "Tue–Sun 6pm–10:30pm · Mon closed",
     "phone": "+886 2 2700 3330",
@@ -151,7 +151,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Le+Blanc+bistro+Da'an+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "fuhong",
@@ -248,7 +249,7 @@
     "price_min": 150,
     "rating": 4.4,
     "review_count": "3,102 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 41, Guangzhou St, Wanhua District",
     "hours": "Daily 11am–8:30pm",
     "phone": "+886 2 2302 4411",
@@ -272,7 +273,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Red+Alley+restaurant+Wanhua+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "aychung",
@@ -286,7 +288,7 @@
     "price_min": 60,
     "rating": 4.1,
     "review_count": "18,440 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 8-1, Emei St, Wanhua District",
     "hours": "Daily 11am–10:30pm",
     "phone": "+886 2 2388 8808",
@@ -312,7 +314,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/阿宗麵線+Ximen+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "moderntoilet",
@@ -404,7 +407,7 @@
     "price_min": 300,
     "rating": 4.5,
     "review_count": "2,158 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 12, Minsheng E Rd, Sec 1, Zhongshan District",
     "hours": "Tue–Sun 9am–5pm · Mon closed",
     "phone": "+886 2 2521 9988",
@@ -429,7 +432,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/WOW+Bistro+Zhongshan+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "raw",
@@ -482,7 +486,7 @@
     "price_min": 400,
     "rating": 4.5,
     "review_count": "16,043 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 18, Minzu E Rd, Zhongshan District",
     "hours": "Daily 6am–12am",
     "phone": "+886 2 2508 1268",
@@ -508,7 +512,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/上引水產+Zhongshan+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "moonmoon-zhongzheng",
@@ -522,7 +527,7 @@
     "price_min": 100,
     "rating": 4.3,
     "review_count": "5,621 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 43, Zhonghua Rd, Sec 1, Zhongzheng District",
     "hours": "Mon–Sat 7am–3pm · Sun closed",
     "phone": "+886 2 2381 6677",
@@ -547,7 +552,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Moon+Moon+Rice+Noodles+Zhongzheng+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "dintaifung-zhongzheng",
@@ -601,7 +607,7 @@
     "price_min": 100,
     "rating": 4.4,
     "review_count": "7,883 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 3, Kaifeng St, Sec 1, Zhongzheng District",
     "hours": "Mon–Sat 6am–2:30pm · Sun closed",
     "phone": "+886 2 2311 5098",
@@ -627,7 +633,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/劉山東牛肉麵+Zhongzheng+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "leihou",
@@ -641,7 +648,7 @@
     "price_min": 50,
     "rating": 4.5,
     "review_count": "3,409 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 12, Dihua St, Sec 1, Datong District",
     "hours": "Daily 7am–6pm",
     "phone": "+886 2 2557 7168",
@@ -667,7 +674,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Lei+Hou+Shandong+Buns+Datong+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "dadaocheng-luroufen",
@@ -760,7 +768,7 @@
     "price_min": 600,
     "rating": 4.8,
     "review_count": "5,135 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "Songgao Rd 11號5F, Xinyi District",
     "hours": "Daily 11:30am–2pm · 2:30–4:30pm · 5:30–9pm (9:30pm Sat/Sun)",
     "phone": "+886 2 2758 8111",
@@ -786,7 +794,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/URBAN+PARADISE+buffet+Xinyi+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "zhanan-xinyi",
@@ -800,7 +809,7 @@
     "price_min": 100,
     "rating": 4.5,
     "review_count": "8,204 reviews",
-    "image_url": "https://images.unsplash.com/photo-1562967914-608f82629710?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/zha-nan-crispy-chicken.webp",
     "address": "No. 22, Xinyi Rd, Sec 5, Xinyi District",
     "hours": "Daily 11am–9pm",
     "phone": "+886 2 2723 4401",
@@ -961,7 +970,7 @@
     "price_min": 50,
     "rating": 4.3,
     "review_count": "52,100 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "Jihe Rd, Shilin District (Jihe Road Night Market)",
     "hours": "Daily 4pm–12am",
     "phone": null,
@@ -986,7 +995,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Shilin+Night+Market+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "goodfriend-noodles",
@@ -1079,7 +1089,7 @@
     "price_min": 300,
     "rating": 4.5,
     "review_count": "7,890 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 353, Fujin St, Songshan District",
     "hours": "Tue–Sun 9am–6pm · Mon closed",
     "phone": "+886 2 2765 8000",
@@ -1104,7 +1114,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Fujin+Tree+353+Songshan+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "texas-roadhouse-taipei",
@@ -1118,7 +1129,7 @@
     "price_min": 600,
     "rating": 4.4,
     "review_count": "6,120 reviews",
-    "image_url": "https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/texas-roadhouse-taipei.webp",
     "address": "No. 77, Zhongxiao E Rd, Sec 4, Songshan District",
     "hours": "Daily 11:30am–10pm",
     "phone": "+886 2 2776 7788",
@@ -1196,7 +1207,7 @@
     "price_min": 150,
     "rating": 4.3,
     "review_count": "4,102 reviews",
-    "image_url": "https://images.unsplash.com/photo-1517486808906-6ca8b3f04846?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/man-lai-ramen.webp",
     "address": "No. 46, Zhonghe St, Beitou District",
     "hours": "Daily 11am–9pm",
     "phone": "+886 2 2892 7766",
@@ -1236,7 +1247,7 @@
     "price_min": 400,
     "rating": 4.6,
     "review_count": "5,521 reviews",
-    "image_url": "https://images.unsplash.com/photo-1562802378-063ec186a863?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/kiki-restaurant-beitou.webp",
     "address": "No. 20, Wenquan Rd, Beitou District",
     "hours": "Daily 11:30am–2pm, 5:30–9:30pm",
     "phone": "+886 2 2898 8899",
@@ -1275,7 +1286,7 @@
     "price_min": 300,
     "rating": 4.6,
     "review_count": "3,145 reviews",
-    "image_url": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/mayur-indian-kitchen.webp",
     "address": "No. 78, Chenggong Rd, Sec 4, Neihu District",
     "hours": "Mon–Sat 11:30am–2:30pm, 5:30–9:30pm · Sun 12–9pm",
     "phone": "+886 2 2799 8891",
@@ -1314,7 +1325,7 @@
     "price_min": 500,
     "rating": 4.5,
     "review_count": "1,892 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 2, Jihu Rd, Neihu District",
     "hours": "Tue–Sun 12pm–2pm, 6–9:30pm · Mon closed",
     "phone": "+886 2 2659 4428",
@@ -1339,7 +1350,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Aqua+Kiss+Neihu+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "nybagels",
@@ -1353,7 +1365,7 @@
     "price_min": 200,
     "rating": 4.4,
     "review_count": "5,670 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 30, Neihu Rd, Sec 2, Neihu District",
     "hours": "Daily 7:30am–5pm",
     "phone": "+886 2 2659 0088",
@@ -1380,7 +1392,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/NY+Bagels+Cafe+Neihu+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "larotisserie",
@@ -1394,7 +1407,7 @@
     "price_min": 500,
     "rating": 4.6,
     "review_count": "2,341 reviews",
-    "image_url": "https://images.unsplash.com/photo-1630564510846-09d14907db47?fm=jpg&q=80&w=1200&auto=format&fit=crop",
+    "image_url": "/images/restaurant-photos/la-rotisserie.webp",
     "address": "No. 90, Nangang Rd, Sec 3, Nangang District",
     "hours": "Tue–Sun 12pm–2:30pm, 6–9:30pm · Mon closed",
     "phone": "+886 2 2653 1122",
@@ -1433,7 +1446,7 @@
     "price_min": 200,
     "rating": 4.4,
     "review_count": "1,988 reviews",
-    "image_url": "https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/second-floor-cafe.webp",
     "address": "No. 22, Sec 2, Nangang Rd, Nangang District",
     "hours": "Mon–Fri 8am–5pm · Sat–Sun 9am–5pm",
     "phone": "+886 2 2651 0099",
@@ -1472,7 +1485,7 @@
     "price_min": 150,
     "rating": 4.3,
     "review_count": "3,881 reviews",
-    "image_url": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/moon-moon-taiwanese-set-meals.webp",
     "address": "No. 5, Sec 1, Nangang Rd, Nangang District",
     "hours": "Mon–Sat 11am–2pm, 5–8pm · Sun closed",
     "phone": "+886 2 2783 5512",
@@ -1511,7 +1524,7 @@
     "price_min": 200,
     "rating": 4.7,
     "review_count": "8,234 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 40, Zhinan Rd, Sec 3, Wenshan District",
     "hours": "Daily 10am–10pm",
     "phone": "+886 2 2939 1001",
@@ -1536,7 +1549,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Maokong+Teahouse+Wenshan+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "fourways-pasta",
@@ -1589,7 +1603,7 @@
     "price_min": 100,
     "rating": 4.5,
     "review_count": "3,609 reviews",
-    "image_url": "",
+    "image_url": "/images/placeholder.webp",
     "address": "No. 3, Zhinan Rd, Sec 2, Wenshan District",
     "hours": "Daily 7am–7pm",
     "phone": "+886 2 2939 7755",
@@ -1615,7 +1629,8 @@
     },
     "maps_url": "https://www.google.com/maps/search/Zhinan+Vegetarian+Kitchen+Wenshan+Taipei",
     "menu": [],
-    "reviews": []
+    "reviews": [],
+    "photo_is_placeholder": true
   },
   {
     "id": "xingfutang",
@@ -1629,7 +1644,7 @@
     "price_min": 80,
     "rating": 4.6,
     "review_count": "18,302 reviews",
-    "image_url": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/xing-fu-tang.webp",
     "address": "No. 60, Xining S Rd, Wanhua District (Ximending)",
     "hours": "Daily 10am–10:30pm",
     "phone": "+886 2 2388 9966",
@@ -1669,7 +1684,7 @@
     "price_min": 120,
     "rating": 4.3,
     "review_count": "9,450 reviews",
-    "image_url": "https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/chun-shui-tang.webp",
     "address": "No. 11, Songgao Rd, Xinyi District (Eslite Spectrum)",
     "hours": "Daily 11am–9:30pm",
     "phone": "+886 2 2722 6208",
@@ -1710,7 +1725,7 @@
     "price_min": 55,
     "rating": 4.4,
     "review_count": "6,120 reviews",
-    "image_url": "https://images.unsplash.com/photo-1484723091739-30a097e8f929?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/bai-shui-douhua.webp",
     "address": "No. 6, Lane 31, Jinshan S Rd, Da'an District (Yongkang St area)",
     "hours": "Mon–Sat 10am–10pm · Sun 10am–9pm",
     "phone": "+886 2 2321 8811",
@@ -1750,7 +1765,7 @@
     "price_min": 70,
     "rating": 4.3,
     "review_count": "3,880 reviews",
-    "image_url": "https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/taro-king.webp",
     "address": "No. 2, Lane 31, Jinshan S Rd, Da'an District (Yongkang St area)",
     "hours": "Daily 11am–10pm",
     "phone": "+886 2 2358 1787",
@@ -1789,7 +1804,7 @@
     "price_min": 150,
     "rating": 4.4,
     "review_count": "14,680 reviews",
-    "image_url": "https://images.unsplash.com/photo-1579584425555-c3ce17fd4351?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/smoothie-house.webp",
     "address": "No. 15, Yongkang St, Da'an District",
     "hours": "Daily 11am–11pm",
     "phone": "+886 2 2321 5725",
@@ -1829,7 +1844,7 @@
     "price_min": 40,
     "rating": 4.2,
     "review_count": "2,940 reviews",
-    "image_url": "https://images.unsplash.com/photo-1509440159596-0249088772ff?w=800&h=600&fit=crop&q=75&fm=webp",
+    "image_url": "/images/restaurant-photos/sunmerry-dongmen.webp",
     "address": "No. 172, Sec 2, Xinyi Rd, Da'an District (Dongmen area)",
     "hours": "Daily 7am–9pm",
     "phone": "+886 2 2394 1555",
